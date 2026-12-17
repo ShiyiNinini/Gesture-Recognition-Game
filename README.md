@@ -1,4 +1,4 @@
-# Hand Gesture Recognition in AR
+# Hand Gesture Recognition Games
 
 A final-year project on controller-free hand interaction. The Quest 3 demo pairs an interactive art gallery with a five-round gesture reaction game. Both experiences run in one Unity application with gesture recognition on the headset.
 
